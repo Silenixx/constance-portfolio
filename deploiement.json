@@ -1,0 +1,11 @@
+{
+  "nom": "Portfolio de Constance",
+  "domaines": [
+    "constance.lukasblanchot.fr",
+    "constance.lukasblanchot.com"
+  ],
+  "exclure": [
+    "dist-ssr",
+    ".git"
+  ]
+}
