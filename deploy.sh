@@ -68,7 +68,7 @@ info "1) Build Vite (npm ci + build)"
 docker run --rm \
   -v "$(pwd):/var/www/app" \
   -w /var/www/app \
-  node:20 bash -lc "
+  node:24-slim bash -lc "
     set -e
     npm ci
     npm run build
